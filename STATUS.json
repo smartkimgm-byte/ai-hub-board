@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-05 14:07:36",
+  "updated_at": "2026-12-05 14:09:39",
   "active": [
     {
       "name": "밤등 18화 영상 (GPU Wan 60fps)",
-      "progress": "283 / 310컷",
-      "pct": 91,
-      "eta": "약 23분 남음 (14:30 예상)",
+      "progress": "285 / 310컷",
+      "pct": 92,
+      "eta": "약 22분 남음 (14:31 예상)",
       "badge": "GPU",
-      "base_time": "14:07 기준"
+      "base_time": "14:09 기준"
     }
   ],
   "channels": {
