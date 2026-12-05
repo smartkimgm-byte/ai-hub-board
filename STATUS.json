@@ -1,21 +1,13 @@
 {
-  "updated_at": "2026-12-05 11:43:46",
+  "updated_at": "2026-12-05 11:45:49",
   "active": [
-    {
-      "name": "밤등 18화 스틸 (gflow)",
-      "progress": "182 / 196장",
-      "pct": 93,
-      "eta": "약 16분 남음 (11:59 예상)",
-      "badge": "gflow",
-      "base_time": "11:43 기준"
-    },
     {
       "name": "밤등 18화 영상 (GPU Wan 60fps)",
       "progress": "78 / 310컷",
       "pct": 25,
-      "eta": "약 3시간 21분 남음 (12/05 15:04 예상)",
+      "eta": "약 3시간 21분 남음 (12/05 15:06 예상)",
       "badge": "GPU",
-      "base_time": "11:43 기준"
+      "base_time": "11:45 기준"
     }
   ],
   "channels": {
