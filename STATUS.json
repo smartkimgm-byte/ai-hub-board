@@ -1,13 +1,21 @@
 {
-  "updated_at": "2026-12-11 07:45:40",
+  "updated_at": "2026-12-11 07:47:46",
   "active": [
     {
       "name": "RTX 4080 실시간 상태",
-      "progress": "VRAM 8151/16376 MiB · 10W · 36°C",
+      "progress": "VRAM 8154/16376 MiB · 10W · 36°C",
       "pct": 0,
       "eta": "GPU 유휴 (대기 중)",
       "badge": "GPU 실시간",
-      "base_time": "07:45 기준"
+      "base_time": "07:47 기준"
+    },
+    {
+      "name": "야담 CPU 영상 조립",
+      "progress": "실행 중",
+      "pct": 50,
+      "eta": "CPU 조립 진행 중",
+      "badge": "실행 중 (CPU)",
+      "base_time": "07:47 기준"
     }
   ],
   "slots": {
