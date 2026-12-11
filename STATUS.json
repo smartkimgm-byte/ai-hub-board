@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 17:18:49",
+  "updated_at": "2026-12-11 17:20:54",
   "active": [
     {
       "name": "RTX 4080 실시간 상태",
@@ -7,7 +7,7 @@
       "pct": 32,
       "eta": "GPU 가동 중",
       "badge": "GPU 실시간",
-      "base_time": "17:18 기준"
+      "base_time": "17:20 기준"
     }
   ],
   "slots": {
