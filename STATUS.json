@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-12 11:17:47",
+  "updated_at": "2026-12-12 11:19:52",
   "active": [
     {
       "name": "RTX 4080 실시간 상태",
-      "progress": "VRAM 14055/16376 MiB · 317W · 64°C",
-      "pct": 88,
+      "progress": "VRAM 14001/16376 MiB · 219W · 67°C",
+      "pct": 97,
       "eta": "GPU 가동 중",
       "badge": "GPU 실시간",
-      "base_time": "11:17 기준"
+      "base_time": "11:19 기준"
     },
     {
       "name": "밤등 27화 스틸 (Flux)",
       "progress": "0 / 586장",
       "pct": 0,
-      "eta": "약 1시간 28분 남음 (12/12 12:45 예상)",
+      "eta": "약 1시간 28분 남음 (12/12 12:47 예상)",
       "badge": "실행 중 (GPU)",
-      "base_time": "11:17 기준"
+      "base_time": "11:19 기준"
     }
   ],
   "slots": {
