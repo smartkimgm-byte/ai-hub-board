@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-12 14:48:05",
+  "updated_at": "2026-12-12 14:50:10",
   "active": [
     {
       "name": "RTX 4080 실시간 상태",
-      "progress": "VRAM 15512/16376 MiB · 257W · 66°C",
-      "pct": 73,
+      "progress": "VRAM 12824/16376 MiB · 248W · 60°C",
+      "pct": 100,
       "eta": "GPU 가동 중",
       "badge": "GPU 실시간",
-      "base_time": "14:48 기준"
+      "base_time": "14:50 기준"
     },
     {
       "name": "밤등 27화 영상 (GPU Wan 832x480)",
-      "progress": "214 / 586컷",
+      "progress": "217 / 586컷",
       "pct": 37,
-      "eta": "약 5시간 22분 남음 (12/12 20:10 예상)",
+      "eta": "약 5시간 20분 남음 (12/12 20:10 예상)",
       "badge": "실행 중 (GPU)",
-      "base_time": "14:48 기준"
+      "base_time": "14:50 기준"
     }
   ],
   "slots": {
