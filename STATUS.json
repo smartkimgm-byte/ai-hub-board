@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-21 14:15:45",
+  "updated_at": "2026-12-21 14:17:50",
   "active": [
     {
       "name": "RTX 4080 실시간 상태",
-      "progress": "VRAM 14852/16376 MiB · 314W · 69°C",
-      "pct": 100,
+      "progress": "VRAM 4325/16376 MiB · 30W · 46°C",
+      "pct": 29,
       "eta": "GPU 가동 중",
       "badge": "GPU 실시간",
-      "base_time": "14:15 기준"
+      "base_time": "14:17 기준"
     }
   ],
   "slots": {
